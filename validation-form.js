@@ -1,0 +1,15 @@
+const form = document.querySelector('#form');
+const errorMsg = document.querySelector('#error-msg');
+const errorIcon = document.querySelector('#error-icon');
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+
+  const email = e.target[0].value
+  const regExp =
+    /[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?/g;
+
+  const isValid = regExp.test(email);
+  errorMsg.classList.toggle('visible', !isValid);
+  errorIcon.classList.toggle('visible', !isValid);
+})

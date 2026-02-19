@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">  
+  <title>Frontend Mentor | Base Apparel coming soon page</title>  
+  <link rel="stylesheet" href="./src/output.css">  
+</head>
+<body class=" font-josefin-sans card-gradient text-Pink-400 min-h-screen flex items-center justify-center antialiased">
+
+  <main>
+    <div class="w-93.75 lg:w-360 lg:h-200 lg:relative lg:pl-41.25 lg:pt-15.5 card-image-background card-gradient m-auto">
+      <div class=" lg:w-111.25 ">
+        <header class="h-21 p-8 lg:p-0 lg:mb-34">
+          <img src="./assets/images/logo.svg" alt="logo basel apparel" class="w-25 lg:w-40">
+        </header>
+  
+        <picture class="lg:absolute lg:right-0 lg:top-0 lg:w-152.5 lg:h-full">
+          <source media="(width >= 768px )" srcset="./assets/images/hero-desktop.jpg">
+          <img src="./assets/images/hero-mobile.jpg" alt="hero image" class="mb-16 lg:mb-0">
+        </picture>
+  
+        <section>
+          <h1
+            class="text-[40px] uppercase text-center font-semibold w-56 m-auto mb-4 tracking-[10px] leading-10 text-Gray-900 lg:text-left lg:m-0 lg:text-[64px] lg:leading-16 lg:tracking-[18px] lg:mb-8 ">
+            <span class="font-light text-Pink-400">We're</span> coming soon
+          </h1>
+  
+          <p class="px-8 text-sm text-center mb-8 lg:text-left lg:p-0 lg:text-base lg:mb-10">
+            Hello fellow shoppers! We're currently building our new fashion store.
+            Add your email below to stay up-to-date with announcements and our launch deals.
+          </p>
+  
+          <form id="form"
+            class="border border-Pink-400 w-77.75 lg:w-full  rounded-[28px] flex items-center place-content-end gap-4 m-auto h-12 relative lg:m-0 ">
+            <input type="email" id="" name="" placeholder="Email Address"
+              class="absolute outline-none pl-4 text-sm w-full h-full rounded-[28px] invalid:border invalid:border-Red-500 peer ">
+  
+            <button type="submit" id="button"
+              class="absolute h-full button-gradient w-16 lg:w-25 rounded-[28px] grid place-content-center cursor-pointer button-shadow text-[13px] ">
+              <img src="./assets/images/icon-arrow.svg" alt="icon arrow">
+            </button>
+  
+            <p id="error-msg" class="invisible absolute peer-invalid:visible top-15 left-4 text-Red-500 text-sm">
+              Please provide a valid email address
+            </p>
+  
+            <img id="error-icon" src="./assets/images/icon-error.svg" alt="icon error"
+              class="absolute right-20 lg:right-29 peer-invalid:visible invisible ">
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  
+  <script src="./validation-form.js"></script>  
+</body>
+</html>
+
+
+

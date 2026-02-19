@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Josefin Sans";
+  src: url('../assets/fonts/JosefinSans-VariableFont_wght.ttf');
+  font-weight: 300 400 600;
+  font-display: swap;
+  font-style: normal;
+  font-optical-sizing: auto;
+}
+
+@layer components {
+  .card-gradient {
+    background: linear-gradient(135deg, hsl(0, 0%, 100%), hsl(0, 100%, 98%));
+  }
+
+  .card-image-background {
+    background-image: url(../assets/images/bg-pattern-desktop.svg);
+  }
+
+  .button-gradient {
+    background: linear-gradient(135deg, hsl(0, 80%, 86%), hsl(0, 74%, 74%));
+  }
+
+  .button-shadow {
+    box-shadow: 0px 15px 20px 0px hsla(0, 44%, 60%, 0.25);
+  }
+}
+
+@theme {
+  --font-josefin-sans: "Josefin Sans";
+
+  --color-Pink-400: hsl(0, 36%, 70%);
+  --color-Red-500: hsl(0, 93%, 68%);
+  --color-Gray-900: hsl(0, 6%, 24%);
+  
+  --color-Gradient1: hsl(0, 0%, 100%);
+  --color-Gradient2: hsl(0, 100%, 98%);
+  --color-Gradient3: hsl(0, 80%, 86%);
+  --color-Gradient4: hsl(0, 74%, 74%);
+}
